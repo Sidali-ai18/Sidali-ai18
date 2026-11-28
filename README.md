@@ -1,76 +1,109 @@
-# AI Engineering & Data Science Portfolio
+<h1 align="center">AI Engineering & Data Science Portfolio</h1>
+<div align="center">
+<img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome Badge"/>
+<img src="https://img.shields.io/static/v1?label=%F0%9F%8C%9F&message=AI%20%26%20Edge%20Systems&style=flat&color=BC4E99" alt="Focus Badge"/>
+<a href="https://sidali-boutana-portfolio.netlify.app"><img src="https://img.shields.io/static/v1?label=Live&message=Portfolio&style=flat&color=00AD9F&logo=netlify" alt="Netlify Badge"/></a>
 
-Building end-to-end intelligent systems — from real-time Edge AI inference on embedded sensors to scalable NLP pipelines and distributed microservices.
+<br/><br/>
+<i>Building end-to-end intelligent systems — from real-time Edge AI inference on embedded sensors to scalable NLP pipelines and distributed microservices</i>
+<br/><br/>
 
----
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python Badge"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow Badge"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch Badge"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot Badge"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI Badge"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter Badge"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL Badge"/>
+</div>
 
-## 🛠️ Technical Skills
+### Contents:
+  - [Skills & Tech Stack](#skills--tech-stack)
+      - [Programming Languages 💻](#programming-languages-)
+      - [AI, Machine Learning & Computer Vision 🧠](#ai-machine-learning--computer-vision-)
+      - [Backend & Distributed Systems ⚡](#backend--distributed-systems-)
+      - [Embedded & Edge IoT 📡](#embedded--edge-iot-)
+      - [Frontend & Mobile 📱](#frontend--mobile-)
+      - [Databases 🗄](#databases-)
+      - [Tools & Platforms 🛠](#tools--platforms-)
+      - [Software Engineering & Project Management 📋](#software-engineering--project-management-)
+  - [Projects & Open-Source](#projects--open-source)
+      - [WINO — Child-Safety Wearable Platform 🛡️](#wino--child-safety-wearable-platform-%EF%B8%8F)
+      - [Qistas HR — AI Recruitment Platform (ATS) 🤝](#qistas-hr--ai-recruitment-platform-ats-)
+      - [Real-Time Seizure Detection Model 🧬](#real-time-seizure-detection-model-)
+      - [Facial Emotion Recognition Model 🎭](#facial-emotion-recognition-model-)
 
-### AI & Machine Learning
-- **Languages & Core:** Python, NumPy, Pandas, Matplotlib
-- **Deep Learning & ML:** TensorFlow, TensorFlow Lite, PyTorch, Keras, Scikit-learn
-- **Computer Vision & NLP:** OpenCV, dlib, NLP, Semantic Search, Vector Embeddings
 
-### Backend & Distributed Systems
-- **Frameworks & APIs:** Spring Boot, FastAPI
-- **Databases:** PostgreSQL, `pgvector`, SQL, MongoDB, NoSQL
-- **Messaging & Streaming:** Apache Kafka, RabbitMQ, EMQX MQTT, Microservices Architecture
+## Skills & Tech Stack
 
-### Embedded & Edge IoT
-- **Hardware & Edge:** ESP32 / ESP8266, Edge AI (TensorFlow Lite), Multimodal Sensor Fusion, GPS & Geofencing, Wearable Prototyping
+#### Programming Languages 💻
+- **Python** - Core language for Deep Learning, Computer Vision, NLP, and Data Science pipelines
+- **JavaScript** - Modern interactive frontend and web application development
+- **Dart** - Cross-platform mobile and web application engineering
+- **PHP** - Server-side web scripting
+- **HTML & CSS** - Semantic markup and responsive UI styling
 
-### Frontend, Mobile & Dev Tools
-- **Client & Web:** Flutter, Dart, React.js, JavaScript, HTML, CSS, PHP
-- **Tools & Platforms:** Git, GitHub, VS Code, AWS Cloud, Codex, Claude Code, Antigravity
+#### AI, Machine Learning & Computer Vision 🧠
+- **TensorFlow & TensorFlow Lite** - Neural network training and quantized on-device Edge AI inference
+- **PyTorch & Keras** - Deep learning experimentation and hybrid CNN-LSTM architectures
+- **Scikit-learn** - Classical machine learning, feature engineering, and model evaluation
+- **OpenCV & dlib** - Real-time image processing, facial detection, and landmark alignment
+- **NLP & Semantic Search** - Automated CV parsing, text embeddings, and vector similarity matching
+- **Pandas, NumPy & Matplotlib** - Multimodal time-series data manipulation, signal processing, and visualization
 
-### Software Engineering & Project Management
-- **Methodologies & Governance:** Agile Methods, Scrum, Requirements Engineering, IT Project Management, ITIL, Project Management 4.0, Workload Estimation & Planning, Risk Assessment & Quality Control, SDLC (Analysis, Design, Testing)
+#### Backend & Distributed Systems ⚡
+- **Spring Boot** - Enterprise microservices, geofencing workflows, and core backend APIs
+- **FastAPI** - High-performance asynchronous Python microservices for AI/NLP model serving
+- **Apache Kafka** - High-throughput distributed event streaming
+- **RabbitMQ** - Asynchronous message queuing and service decoupling
+- **EMQX MQTT** - Low-latency IoT telemetry ingestion from embedded edge nodes
 
----
+#### Embedded & Edge IoT 📡
+- **ESP32 / ESP8266** - Microcontroller firmware for real-time wireless telemetry streaming
+- **Edge AI (TFLite)** - Low-latency on-device fall and seizure inference
+- **Multimodal Sensor Fusion** - Combining IMU motion streams, physiological signals, and GPS coordinates
+- **GPS & Geofencing** - Real-time location tracking and safe-zone boundary alerts
 
-## 🚀 Featured Projects
+#### Frontend & Mobile 📱
+- **Flutter** - Cross-platform mobile and web applications for real-time alerts and live maps
+- **React.js** - Component-driven web interfaces and interactive dashboards
 
-### 1. WINO — IoT & Edge AI Child-Safety Wearable Platform
-*IoT • Edge AI • Distributed Systems*
+#### Databases 🗄
+- **PostgreSQL & pgvector** - Relational storage paired with high-dimensional vector similarity search
+- **MongoDB & NoSQL** - Document-oriented and flexible schema data stores
+- **SQL** - Relational data modeling and query optimization
 
-A child-safety ecosystem combining a wearable hardware prototype, GPS tracking, geofencing, and on-device AI-based fall and seizure detection connected to a real-time guardian mobile application.
-- **Edge & AI:** Embedded wearable prototype streaming multimodal telemetry and GPS coordinates via ESP32/ESP8266 nodes with on-device TensorFlow Lite inference and a hybrid CNN-LSTM pipeline.
-- **Distributed Backend:** Event-driven microservices architecture leveraging EMQX MQTT, Apache Kafka, RabbitMQ, Spring Boot, and PostgreSQL.
-- **Client Application:** Cross-platform Flutter mobile app delivering instant guardian alerts, live tracking, and geofence monitoring.
-- **Tech Stack:** `ESP32 / ESP8266` · `TensorFlow Lite` · `CNN-LSTM` · `Spring Boot` · `Apache Kafka` · `RabbitMQ` · `EMQX MQTT` · `PostgreSQL` · `Flutter`
-- **Links:** [Platform Repository](https://github.com/Sidali-ai18/Real-Time-Kids-Tracking-System_Test) | [AI Model Repository](https://github.com/Sidali-ai18/Wino_AI18)
+#### Tools & Platforms 🛠
+- **Git & GitHub** - Version control and collaborative open-source development
+- **VS Code** - Primary development environment
+- **AWS Cloud** - Cloud Foundations & Generative AI Foundations
+- **Codex, Claude Code & Antigravity** - AI-assisted software engineering workflows
 
----
+#### Software Engineering & Project Management 📋
+- **Agile Methods & Scrum** - Iterative delivery, sprint planning, and cross-functional collaboration
+- **Requirements Engineering & SDLC** - End-to-end system analysis, architecture design, and testing
+- **IT Project Management & ITIL** - Project Management 4.0, workload estimation, risk assessment, and quality control
 
-### 2. Qistas HR — AI Recruitment Platform (ATS)
-*Applied NLP • Full-Stack AI*
 
-An AI-powered Applicant Tracking System automating candidate-to-job matching through NLP-based CV parsing and vector semantic search.
-- **NLP & Vector Search:** Automated structured CV extraction and semantic similarity ranking backed by PostgreSQL and `pgvector`.
-- **Hybrid Backend:** Combines FastAPI for AI/NLP inference services with Spring Boot for core ATS workflows.
-- **Client Experience:** Responsive cross-platform interface built with Flutter.
-- **Tech Stack:** `Spring Boot` · `FastAPI` · `PostgreSQL` · `pgvector` · `NLP` · `Flutter`
-- **Links:** [Live Demo](https://qistas-hr.netlify.app/)
+## Projects & Open-Source
 
----
+#### WINO — Child-Safety Wearable Platform 🛡️
+- [Platform Repository](https://github.com/Sidali-ai18/Real-Time-Kids-Tracking-System_Test) - *IoT • Edge AI • Distributed Systems*
+- [AI Model Repository](https://github.com/Sidali-ai18/Wino_AI18) - *Edge Inference & Sensor Fusion*
+- End-to-end child-safety ecosystem combining a wearable hardware prototype (`ESP32 / ESP8266`), GPS tracking, geofencing, and AI-based fall and seizure detection with a cross-platform `Flutter` guardian app.
+- Event-driven microservices backend built with `EMQX MQTT`, `Apache Kafka`, `RabbitMQ`, `Spring Boot`, and `PostgreSQL`.
 
-### 3. Real-Time Seizure Detection Model
-*Deep Learning • Edge AI*
+#### Qistas HR — AI Recruitment Platform (ATS) 🤝
+- [Live Platform Demo](https://qistas-hr.netlify.app/) - *Applied NLP • Full-Stack AI*
+- AI-powered recruitment platform (ATS) matching candidates to job openings via NLP-based CV parsing and semantic vector search.
+- Built with a hybrid `Spring Boot` + `FastAPI` backend, `PostgreSQL` (`pgvector`) for embedding similarity search, and a `Flutter` frontend.
 
-A deep learning pipeline for real-time seizure detection using multimodal wearable sensor streams, engineered from raw signal preprocessing to quantized edge deployment.
-- **Model Architecture:** Hybrid CNN-LSTM network capturing both spatial sensor patterns and temporal sequence dynamics.
-- **Data Pipeline:** End-to-end feature-engineering workflow for multimodal physiological and motion signals.
-- **Edge Deployment:** Optimized TensorFlow Lite conversion workflow targeting resource-constrained hardware.
-- **Tech Stack:** `Python` · `TensorFlow` · `TensorFlow Lite` · `Keras` · `CNN-LSTM` · `NumPy` · `Pandas`
-- **Links:** [GitHub Repository](https://github.com/Sidali-ai18/Wino_AI18)
+#### Real-Time Seizure Detection Model 🧬
+- [GitHub Repository](https://github.com/Sidali-ai18/Wino_AI18) - *Deep Learning • Edge AI*
+- Real-time seizure detection pipeline trained on multimodal wearable sensor data using a hybrid `CNN-LSTM` architecture.
+- Includes a full feature-engineering pipeline (`Python`, `NumPy`, `Pandas`) and a quantized `TensorFlow Lite` edge deployment workflow.
 
----
-
-### 4. Facial Emotion Recognition Model
-*Computer Vision • Deep Learning*
-
-An end-to-end facial expression recognition pipeline built from scratch for automated classification of facial emotional states (`Happy`, `Angry`, `Neutral`).
-- **Dataset & Preprocessing:** Custom facial dataset collection, face detection, and landmark alignment using OpenCV and dlib.
-- **Model Training:** Image preprocessing pipeline and neural network experimentation in TensorFlow and Keras for automated expression classification.
-- **Tech Stack:** `Python` · `OpenCV` · `dlib` · `TensorFlow` · `Keras` · `Computer Vision`
-- **Links:** [GitHub Repository](https://github.com/Sidali-ai18/Dl_miniProject)
+#### Facial Emotion Recognition Model 🎭
+- [GitHub Repository](https://github.com/Sidali-ai18/Dl_miniProject) - *Computer Vision • Deep Learning*
+- Mini facial emotion recognition model built from scratch using `Python`, `OpenCV`, `dlib`, `TensorFlow`, and `Keras`.
+- Covers custom dataset collection (`Happy`, `Angry`, `Neutral` facial images), landmark preprocessing, and neural network experimentation for automated expression classification.
